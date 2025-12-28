@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Model files
+*.pt
+*.pth
+*.pkl
+*.npy
+
+# Data files
+data/**/*.pt
+data/**/*.pkl
+data/**/*.npy
+
+# Expert checkpoints
+expert/**/checkpoints/
+expert/**/*.pt
+
+# Proxy representations
+data/proxy/**/*.pt
+
+# Network data
+networks/path/to/dataset/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+networks/study/

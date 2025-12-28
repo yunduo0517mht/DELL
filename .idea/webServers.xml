@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="967033b5-af5e-4446-88aa-d93ec56708ca" name="远程">
+        <fileTransfer accessType="SFTP" host="region-46.seetacloud.com" port="23706" sshConfigId="00a678c3-99af-4458-a632-01867bde4c6c" sshConfig="root@region-46.seetacloud.com:23706 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

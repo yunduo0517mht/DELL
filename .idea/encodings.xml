@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding" defaultCharsetForPropertiesFiles="UTF-8">
+    <file url="file://$PROJECT_DIR$/data/datasets/TASK1/LLM-mis1.json" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/data/原始网络/TASK1_LLM-mis/0.json" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/expert/4.11(86)results/TASK1_LLM-mis_intent_None_test.pt" charset="UTF-16" />
+    <file url="file://$PROJECT_DIR$/expert/4.11(86)results/TASK1_LLM-mis_retrieval_Stance_test.pt" charset="UTF-16" />
+  </component>
+</project>
